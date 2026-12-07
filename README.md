@@ -1,7 +1,7 @@
 ::: {align="center"}
 `<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:ff4fa3,50:a855f7,100:22d3ee&section=header&reversal=false" width="100%" alt="Pink purple cyan gradient header" />`{=html}
 
-`<img src="assets/atik-ascii.gif" alt="Animated ASCII ATIK terminal logo" width="100%" />`{=html}
+`<img src="atik-ascii.gif" alt="Animated ASCII ATIK terminal logo" width="100%" />`{=html}
 
 `<a href="https://github.com/mehatik">`{=html}
 `<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=FF4FA3&center=true&vCenter=true&width=700&lines=I+turn+ideas+into+code;Game+Developer+%7C+Creative+Developer;Three.js+%7C+Babylon.js+%7C+JavaScript;Building+interactive+worlds+and+digital+experiences" alt="Animated developer introduction" />`{=html}
